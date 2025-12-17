@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel - Intelligent IDS Dashboard",
+  "description": "A React-based visualization of an Intelligent Intrusion Detection System. It simulates network traffic, detects anomalies in real-time using heuristics, and uses Gemini to analyze potential threats.",
+  "requestFramePermissions": []
+}
